@@ -1,0 +1,83 @@
+My Work Manager – How It Works & How to Run
+My Work Manager is a lightweight, standalone web application for managing personal work, projects, schedules, and finances.
+
+It is built using HTML5, CSS3, and JavaScript. You do not need to install a database, web server, or additional software to use it.
+
+1. How does it work?
+The application has five main sections:
+Section	Function
+Dashboard	View income, expenses, deposits, balance and recent activities.
+Daily Tasks	Create and manage daily tasks.
+Projects	Track projects and their progress.
+Work Schedule	Organize work schedules, dates and times.
+Finance	Track income, expenses and deposits.
+Available features
+- Add new records.
+- Edit existing records.
+- Delete unwanted records.
+- Set task and project status.
+- Automatically calculate financial balance.
+- Backup all records into JSON.
+- Restore records from a JSON backup.
+- Print records or save them as PDF.
+Financial calculation
+The application calculates the available balance using:
+\[
+\text{Balance} = \text{Income} + \text{Deposit} - \text{Expense}
+\]
+
+All financial amounts are displayed in Bangladeshi Taka (৳).
+
+
+# How to run on a computer
+Steps:
+1. Download my_work_manager_offline.html.
+2. Locate the downloaded file.
+3. Double-click the HTML file.
+4. Select Google Chrome, Microsoft Edge, or Firefox.
+5. The application will open in your browser.
+6. Start adding your tasks, projects and financial records.
+Alternative: Right-click the file → Open with → Google Chrome.
+
+# How to run on Android mobile
+
+Method 1: Using an Android HTML viewer
+1. Download the HTML file.
+2. Open your file manager.
+3. Find the downloaded HTML file.
+4. Open it using a compatible HTML viewer or browser.
+5. Start using the application.
+
+Method 2: Using Chrome
+
+If your Android browser supports opening local HTML files, open the file through the browser. You can also host the HTML file online and access it through Chrome.
+
+
+4. How to run on iPhone
+1. Download the HTML file.
+2. Save it in the Files app.
+3. Try opening it with a compatible browser or HTML viewer.
+4. Alternatively, host the file online and access it using Safari.
+
+How does data storage work?
+Your browser
+
+Chrome / Edge / Firefox
+
+Browser LocalStorage
+
+mwm_offline_v1
+Local data storage
+
+JSON Backup
+
+MyWorkManager-Backup-date.json
+
+
+Important technical details:
+- Records are stored in browser LocalStorage.
+- Internet connectivity is not required after the HTML file is available.
+- Data is not automatically synchronized between mobile and computer.
+- Different browsers have separate storage.
+- Clearing browser data can permanently delete records.
+- JSON Backup and Restore allow you to transfer records between devices.
